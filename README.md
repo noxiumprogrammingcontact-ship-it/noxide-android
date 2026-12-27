@@ -1,14 +1,17 @@
 # Noxide Mobile
 
-Mobile Noxium editor (installable web app / PWA) + Android project source.
+Noxium/Noxide mobile editor for Android.
 
-## Install on phone/tablet (one click)
+## One-click APK download
 
-Open this link on your Android phone/tablet:
+**[Download Noxide Mobile APK](https://github.com/noxiumprogrammingcontact-ship-it/noxide-android/releases/download/latest/app-debug.apk)**
 
-**https://noxiumprogrammingcontact-ship-it.github.io/noxide-android/**
+(On Android, open the link, download, then allow install if prompted.)
 
-Then tap **Install app** (or browser menu → **Add to Home screen**).
+## Install as web app (alternative)
+
+Open: https://noxiumprogrammingcontact-ship-it.github.io/noxide-android/  
+Then tap **Install app** / **Add to Home screen**.
 
 ## What you get
 
