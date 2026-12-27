@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Noxide Mobile</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo">Nx</div>
+      <div>
+        <div class="title">Noxide Mobile</div>
+        <div class="subtitle">Noxium editor for Android</div>
+      </div>
+    </div>
+    <div class="actions">
+      <button id="btnNew">New</button>
+      <button id="btnSave" class="primary">Save</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="editor-pane">
+      <div class="pane-header">
+        <span id="filename">main.nox</span>
+        <span class="pill">Noxium</span>
+      </div>
+      <textarea id="editor" spellcheck="false" autocomplete="off" autocorrect="off" autocapitalize="off"></textarea>
+    </section>
+
+    <section class="side-pane">
+      <div class="card">
+        <div class="card-title">Quick Run (snippet preview)</div>
+        <p class="muted">This mobile app is a lightweight Noxium editor. For full run/check/LSP, use Noxide desktop with the <code>noxium</code> toolchain.</p>
+        <button id="btnSample">Load sample</button>
+        <button id="btnCopy">Copy code</button>
+      </div>
+      <div class="card">
+        <div class="card-title">Console</div>
+        <pre id="console" class="console">Ready.</pre>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+  <script>
+    if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js').catch(()=>{});
+  </script>
+</body>
+</html>

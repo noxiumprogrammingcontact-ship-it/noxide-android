@@ -1,29 +1,28 @@
-# Noxide Mobile (Android)
+# Noxide Mobile
 
-A lightweight **Noxium/Noxide mobile editor** for Android.
+Mobile Noxium editor (installable web app / PWA) + Android project source.
 
-- Edit `.nox` code on your phone
-- Save locally on device
-- Copy/share snippets easily
-- Noxium-themed UI
+## Install on phone/tablet (one click)
 
-> This is the mobile editor companion. For full run/check/LSP/terminal, use Noxide desktop with the `noxium` toolchain.
+Open this link on your Android phone/tablet:
 
-## One-click download (APK)
+**https://noxiumprogrammingcontact-ship-it.github.io/noxide-android/**
 
-1. Open the **Actions** tab in this GitHub repo.
-2. Open the latest **Android** workflow run.
-3. Download the **noxide-mobile-debug-apk** artifact.
+Then tap **Install app** (or browser menu → **Add to Home screen**).
 
-## Build locally
+## What you get
 
-```bash
-gradle assembleDebug
-```
+- Noxium code editor on mobile
+- Local save on device
+- Copy/sample/new file
+- Works offline after install
 
-(Requires Android SDK + Java 17.)
+## Android APK (GitHub Actions)
 
-## Project
+If you want the native Android APK build:
+- https://github.com/noxiumprogrammingcontact-ship-it/noxide-android/actions
 
-- Android: Kotlin + WebView
-- Editor: local HTML/CSS/JS assets
+## Dev
+
+Web app source: `docs/`  
+Android project: `app/`
